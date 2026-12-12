@@ -1,0 +1,23 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #1a1a1a; /* Темный фон страницы */
+  color: #ffffff; /* Белый текст по умолчанию */
+}
+
+/* Делаем поля ввода светлыми и с черным текстом */
+input[type="text"], input[type="search"] {
+  background-color: #ffffff;
+  color: #000000;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Кнопки (Добавить, Очистить, фильтры) */
+button {
+  cursor: pointer;
+}
